@@ -11,7 +11,7 @@ Discussions:
 * https://www.slac.stanford.edu/econf/C0405241/proceedings/Quarks/penin.pdf
 * https://inis.iaea.org/collection/NCLCollectionStore/_Public/30/040/30040454.pdf
 * https://journals.aps.org/prd/abstract/10.1103/PhysRevD.72.034021
-==========
+
 
 Archana will show the lattice data hat she has fitted.
 
