@@ -4,3 +4,5 @@ https://arxiv.org/pdf/2303.08347.pdf
 
 50 years of QCD in Physical Review:
 https://journals.aps.org/collections/50-years-QCD?utm_source=announcement&utm_medium=email&utm_campaign=50thqcd
+
+https://arxiv.org/pdf/2112.13533.pdf
