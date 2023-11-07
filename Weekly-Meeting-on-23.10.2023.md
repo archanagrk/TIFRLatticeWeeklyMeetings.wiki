@@ -6,3 +6,5 @@ https://arxiv.org/pdf/2303.08347.pdf
 https://journals.aps.org/collections/50-years-QCD?utm_source=announcement&utm_medium=email&utm_campaign=50thqcd
 
 https://arxiv.org/pdf/2112.13533.pdf
+
+https://arxiv.org/pdf/2307.05593.pdf
