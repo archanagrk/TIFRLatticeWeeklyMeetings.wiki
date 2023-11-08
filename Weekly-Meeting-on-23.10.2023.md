@@ -8,3 +8,8 @@ https://journals.aps.org/collections/50-years-QCD?utm_source=announcement&utm_me
 https://arxiv.org/pdf/2112.13533.pdf
 
 https://arxiv.org/pdf/2307.05593.pdf
+
+https://arxiv.org/pdf/2311.03516.pdf
+
+https://arxiv.org/pdf/2311.04206.pdf
+
